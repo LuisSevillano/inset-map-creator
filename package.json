@@ -1,0 +1,30 @@
+{
+	"name": "inset-map-creator",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"data:build": "node scripts/build-boundaries.mjs",
+		"data:verify": "node scripts/verify-boundaries.mjs",
+		"data:refresh": "npm run data:build && npm run data:verify"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^3.0.10",
+		"@sveltejs/kit": "^2.53.4",
+		"@sveltejs/vite-plugin-svelte": "^6.2.4",
+		"mapshaper": "^0.6.113",
+		"svelte": "^5.53.6",
+		"svelte-check": "^4.4.4",
+		"vite": "^7.3.1"
+	},
+	"dependencies": {
+		"d3-geo": "^3.1.1",
+		"maplibre-gl": "^5.19.0",
+		"topojson-client": "^3.1.0"
+	}
+}

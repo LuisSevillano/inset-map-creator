@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+	--ink-strong: #273444;
+	--ink-soft: #64748b;
+	--panel-bg: rgba(247, 249, 251, 0.92);
+	--panel-stroke: #c8d2dc;
+	--panel-shadow: 0 10px 24px rgba(30, 41, 59, 0.12);
+	--accent: #356a97;
+	--accent-strong: #2e5f8b;
+	--accent-soft: #e6f1fd;
+	--radius: 4px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	width: 100%;
+	min-height: 100%;
+}
+
+body {
+	font-family:
+		'IBM Plex Sans',
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		sans-serif;
+	color: var(--ink-strong);
+	background: repeating-linear-gradient(
+			90deg,
+			rgba(20, 54, 82, 0.03) 0,
+			rgba(20, 54, 82, 0.03) 1px,
+			transparent 1px,
+			transparent 24px
+		),
+		repeating-linear-gradient(
+			0deg,
+			rgba(20, 54, 82, 0.03) 0,
+			rgba(20, 54, 82, 0.03) 1px,
+			transparent 1px,
+			transparent 24px
+		),
+		linear-gradient(165deg, #eef5fb 0%, #f7fbff 54%, #edf3fb 100%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: inherit;
+	letter-spacing: -0.015em;
+}
+
+button,
+input,
+select {
+	font: inherit;
+	color: inherit;
+}
+
+code,
+pre,
+.mono {
+	font-family: 'IBM Plex Mono', 'Consolas', monospace;
+}
+
+.map-shell.draw-mode .maplibregl-canvas {
+	cursor: crosshair;
+}

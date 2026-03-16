@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Inset Map Creator preview">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#e7f0f8" />
+      <stop offset="100%" stop-color="#f5f8fb" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a9c8de" />
+      <stop offset="100%" stop-color="#8db4d1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <rect x="42" y="42" width="320" height="546" rx="12" fill="#f8fbff" stroke="#c6d4e2" />
+  <text x="72" y="88" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3" fill="#61748a">INSET</text>
+  <text x="72" y="132" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#304156">Inset Map Creator</text>
+  <text x="72" y="168" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="20" fill="#5f748b">Generador de mapas de contexto</text>
+
+  <rect x="72" y="220" width="260" height="56" rx="8" fill="#356a97" />
+  <text x="202" y="256" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">GLOBE</text>
+
+  <rect x="72" y="294" width="260" height="56" rx="8" fill="#ffffff" stroke="#cbd7e3" />
+  <text x="202" y="330" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#52657a">PROYECTO</text>
+
+  <rect x="72" y="370" width="260" height="140" rx="8" fill="#ffffff" stroke="#cbd7e3" />
+  <text x="92" y="406" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#3f556c">BBox y centrado</text>
+  <text x="92" y="438" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" fill="#62778e">Carga GeoJSON, dibuja bbox y</text>
+  <text x="92" y="462" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="16" fill="#62778e">exporta el inset en SVG.</text>
+
+  <rect x="390" y="42" width="768" height="546" rx="12" fill="#edf4fa" stroke="#c6d4e2" />
+  <rect x="420" y="72" width="708" height="486" rx="8" fill="url(#sea)" />
+
+  <path d="M430 300 C520 220, 610 340, 720 280 C820 230, 920 330, 1120 250 L1120 560 L430 560 Z" fill="#f3efe7" opacity="0.95" />
+  <path d="M460 260 C540 210, 650 290, 760 250 C860 220, 980 280, 1100 220" fill="none" stroke="#d3dbdf" stroke-width="2" />
+
+  <rect x="860" y="86" width="252" height="286" rx="10" fill="#f9fcff" stroke="#c6d4e2" />
+  <text x="882" y="118" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#61748a">VISTA DE CONTEXTO</text>
+  <text x="882" y="150" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#304156">Insetmap Creator</text>
+
+  <circle cx="988" cy="236" r="86" fill="#c8dae7" stroke="#9eb4c7" stroke-width="2" />
+  <path d="M957 220 C972 204, 993 206, 1002 224 C1009 238, 997 258, 976 254 C962 252, 952 236, 957 220 Z" fill="#f5f2e8" stroke="#4c5f72" stroke-width="1.5" />
+  <rect x="977" y="210" width="30" height="24" rx="2" fill="none" stroke="#ff4545" stroke-width="2.5" />
+
+  <rect x="882" y="310" width="208" height="44" rx="8" fill="#356a97" />
+  <text x="986" y="338" text-anchor="middle" font-family="IBM Plex Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">DESCARGAR SVG</text>
+</svg>
